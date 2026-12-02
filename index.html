@@ -21,6 +21,6 @@ input[type=range]{width:100%}
 <label>Показать слоёв: <span id="nv"></span><input id="n" type="range" min="1" max="17" value="17" step="1"></label>
 </div>
 <script src="data.js"></script>
-<script>window.addEventListener("error",function(e){var s=document.getElementById("status");s.style.display="flex";s.textContent="Ошибка: "+e.message})</script>
+<script>window.addEventListener("error",function(e){var s=document.getElementById("status");if(window.__failed)return;s.style.display="flex";s.textContent="Ошибка: "+e.message})</script>
 <script src="viewer.js"></script>
 </body></html>
